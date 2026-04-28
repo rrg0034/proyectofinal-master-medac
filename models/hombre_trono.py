@@ -6,7 +6,8 @@ class HombreDeTrono(Base):
 
     id = Column(Integer, primary_key=True)
 
-    participacion_id = Column(Integer, ForeignKey("participaciones.id"))
+    trono_id = Column(Integer, ForeignKey("tronos.id"))
+    # participacion_id = Column(Integer, ForeignKey("participaciones.id"))
 
     altura_hombro = Column(Float)
     talla = Column(Integer, nullable=True)
@@ -18,3 +19,7 @@ class HombreDeTrono(Base):
 
     varal = Column(Integer)
     puesto = Column(Integer)
+
+    antiguedad = Column(Integer)
+    experiencia = Column(Integer)
+    edad = Column(Integer)

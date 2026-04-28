@@ -13,5 +13,6 @@ class Trono(Base):
     cofradia_id = Column(Integer, ForeignKey("cofradias.id"))
 
     varales = Column(Integer)
-    capacidad = Column(Integer)
+    hombres_por_varal = Column(Integer)
+    # capacidad = Column(Integer)
     peso = Column(Integer)

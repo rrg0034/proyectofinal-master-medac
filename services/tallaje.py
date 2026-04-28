@@ -55,6 +55,13 @@ def tallar_trono_realista(db, trono_id):
         "espera": espera
     }
 
+def calcular_puntuacion(h):
+    return (
+        h.altura * 0.4 +
+        h.antiguedad * 0.2 +
+        h.experiencia * 0.2
+    )
+
 # def tallaje_trono_realista(trono_id):
 #     """
 #     Tallaje realista de trono tipo barco

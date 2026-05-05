@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from database.database import init_db
 from routes import cofradias, hermanos, hombres_de_trono, hermandades, tronos
 
-app = FastAPI(title="Tallaje de Hombres de Trono - Semana Santa de Malaga")
+app = FastAPI(title="Sistema de Tallaje - Semana Santa de Malaga")
 
 @app.on_event("startup")
 def startup():
